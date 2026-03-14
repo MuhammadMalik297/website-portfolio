@@ -1,0 +1,16 @@
+<svg width="160" height="160" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="warmStroke" x1="24" y1="24" x2="136" y2="136" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8D9A3"></stop>
+      <stop offset="1" stop-color="#F2A84D"></stop>
+    </linearGradient>
+    <linearGradient id="coolStroke" x1="32" y1="20" x2="128" y2="144" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B6FFF7"></stop>
+      <stop offset="1" stop-color="#76E7DD"></stop>
+    </linearGradient>
+  </defs>
+  <path d="M24 52L52 24H108L136 52V108L108 136H52L24 108Z" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.12)"></path>
+  <path d="M38 108V48L60 80L82 48V108" stroke="url(#warmStroke)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"></path>
+  <path d="M76 108V48L98 80L120 48V108" stroke="url(#coolStroke)" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"></path>
+  <circle cx="122" cy="118" r="5" fill="#76E7DD"></circle>
+</svg>

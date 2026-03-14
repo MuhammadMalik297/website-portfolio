@@ -1,0 +1,16 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#090B11"></rect>
+  <circle cx="180" cy="140" r="220" fill="#F2A84D" fill-opacity="0.14"></circle>
+  <circle cx="980" cy="120" r="180" fill="#76E7DD" fill-opacity="0.10"></circle>
+  <rect x="72" y="72" width="1056" height="486" rx="32" fill="#101520" fill-opacity="0.78" stroke="rgba(255,255,255,0.12)"></rect>
+  <text x="96" y="170" fill="#F9D6A4" font-family="Inter, Arial, sans-serif" font-size="22" letter-spacing="6">MUHAMMAD MALIK</text>
+  <text x="96" y="255" fill="white" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="700">
+    AI, Data, Automation, and
+  </text>
+  <text x="96" y="325" fill="white" font-family="Inter, Arial, sans-serif" font-size="54" font-weight="700">
+    Digital Systems Portfolio
+  </text>
+  <text x="96" y="408" fill="rgba(255,255,255,0.72)" font-family="Inter, Arial, sans-serif" font-size="28">
+    AI • ML • BI • QA • Automation • Websites • Shopify
+  </text>
+</svg>
